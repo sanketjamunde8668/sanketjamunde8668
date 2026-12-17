@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Sanket Jamunde
 
-### 💻 Computer Science Student | Web Developer | AI & Automation Enthusiast
+### 💻 |   Web Developer | AI Automation |
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Turning+ideas+into+real+projects...;Building+responsive+websites+%F0%9F%8C%90;Exploring+AI+%26+Automation+%F0%9F%A4%96;Always+learning+something+new+%F0%9F%93%9A)
 
